@@ -1,7 +1,7 @@
 {
   "name": "solstice-kiosk",
   "version": "1.0.0",
-  "description": "Solstice Events Co. check-in kiosk — async badge-print pivot (Meridian Pivot, Assignment 2)",
+  "description": "Asynchronous event check-in and badge printing kiosk service for Solstice Events Co.",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
