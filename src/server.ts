@@ -117,7 +117,7 @@ const KIOSK_HTML = `<!DOCTYPE html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Solstice Events — Badge Check-in Kiosk</title>
-  <meta name="description" content="Assignment 2: Solstice Events Co. async badge check-in kiosk — async webhook pivot prototype." />
+  <meta name="description" content="Solstice Events Co. async badge check-in kiosk and queue manager." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
@@ -308,7 +308,7 @@ const KIOSK_HTML = `<!DOCTYPE html>
   <div class="hero-icon">🎫</div>
   <div class="hero-text">
     <h1>Solstice Events Co. — Badge Check-in Kiosk</h1>
-    <p>Async print-queue model · Assignment 2 — Meridian Pivot Sprint</p>
+    <p>Asynchronous print-queue and webhook management system</p>
   </div>
   <div class="hero-badge">POST-PIVOT: Async / Webhook</div>
 </div>
